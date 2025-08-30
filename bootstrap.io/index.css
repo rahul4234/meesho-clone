@@ -1,0 +1,164 @@
+
+    * {
+      box-sizing: border-box;
+      padding: 0;
+      margin: 0;
+    }
+    .navbar .nav-link {
+  transition: color 0.3s ease, background-color 0.3s ease;
+  padding: 8px 15px;
+  border-radius: 5px;
+  font-size: larger;
+  color: black;
+  text-align: center;
+}
+
+
+.navbar .nav-link:hover {
+  color: red ;
+  background-color: hotpink ;
+}
+
+    .container-fluid {
+      height: 60px;
+    }
+    .img-1 {
+      height: 60px;
+      width: auto;
+    }
+    .fa-search
+    {
+       position: relative;
+  width: 100%;
+  max-width: 600px;
+    }
+    .fa-search input {
+  width: 100%;
+  padding: 10px 15px 10px 40px; 
+  border: 1px solid #b0b0c0;
+  border-radius: 6px;
+  font-size: 16px;
+  outline: none;
+}
+.fa-search i {
+  position: absolute;
+  left: 12px;
+  top: 70%;
+  transform: translateY(-50%);
+  color: #666;
+  font-size: 18px;
+}
+.become
+{
+  /* position: absolute; */
+  /* top: 70%; */
+   transform: translateY(50%);
+   text-align: center;
+   padding: 5px;
+   margin: 10px;
+}
+.investor
+{
+  transform: translateY(50%);
+   text-align: center;
+   padding: 5px;
+   margin: 10px;
+}
+.first-bar {
+  display: flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  gap: 30px;              
+  padding: 12px 20px;
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+  background-color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.first-bar span {
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.3s ease, border-bottom 0.3s ease;
+  padding-bottom: 5px;
+}
+/* .first-bar:hover
+{
+  color: yellow;
+} */
+.carousel-item img {
+  height: 450px;          
+  object-fit: cover; 
+}
+span:hover
+{
+  color: red;
+}
+.policy
+{
+  margin: 10px;
+  padding: 10px;
+  height: 50px;
+  width: 15s00px;
+  border: 1px solid hotpink;
+}
+.returns
+{
+   display: block;
+  margin-left: 40%;
+  margin-right: auto;
+}
+.returns-1
+{
+  text-align: center;
+}
+.policy-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;                
+  padding: 12px 20px;
+  border: 1px solid pink;
+  border-radius: 8px;
+  max-width: 1500px;
+  margin: 20px auto;
+  font-size: 16px;
+}
+
+.policy-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+}
+
+.policy-divider {
+  width: 1px;
+  height: 20px;
+  background-color: #ccc;
+}
+.images {
+  display: flex;
+  flex-wrap: wrap;    
+  gap: 20px;          
+  justify-content: center;
+}
+
+.images img {
+  width: 150px;       
+  height: auto;
+  border-radius: 6px;
+}
+.big-screen
+{
+  margin: 20px
+}
+.verity
+{
+  display: flex;
+  height: 250px;
+  width: 250px;
+  
+}
+
